@@ -6,3 +6,7 @@ svör við spurningum
  basically þetta er file með öllu sem tengist leiknum sama hvort það er scrript,prefab eða material. 
 4. hierarchy er þar sem allt sem þú ert að nota er sínt
 5.inspector er þar sem maður sér components af einhveru sem er selected(sínir preview ef maður velur script
+### video
+* unit 1
+* unit 3
+* unit 5
