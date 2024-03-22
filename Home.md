@@ -11,6 +11,6 @@ svör við spurningum
 * unit 3
 * unit 5
 ### scriptur
-* unit 1
+* [unit 1](https://github.com/JasonHelgi/LeikForr-Jason2024/blob/verk1unit1Scripts/FollowPlayer.cs)
 * unit 3
 * unit 5
