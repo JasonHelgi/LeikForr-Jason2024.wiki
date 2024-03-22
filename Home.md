@@ -10,3 +10,7 @@ svör við spurningum
 * [unit 1](https://youtu.be/Ryw10JT6Elw)
 * unit 3
 * unit 5
+### scriptur
+* unit 1
+* unit 3
+* unit 5
