@@ -3,4 +3,4 @@ markmiðið af þessum leik er að ná eins mikiðaf stigum á stuttum tíma og 
 
 * [video](https://youtu.be/UpgIRRMjlx0)
 * [release](https://github.com/JasonHelgi/LeikForr-Jason2024/releases/tag/v3.1.0)
-*[scriptur](https://github.com/JasonHelgi/LeikForr-Jason2024/tree/verk3scripts)
+* [scriptur](https://github.com/JasonHelgi/LeikForr-Jason2024/tree/verk3scripts)
